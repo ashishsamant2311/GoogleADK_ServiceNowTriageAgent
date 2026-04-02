@@ -1,0 +1,186 @@
+Incident Number,Short description,Caller,Affected User,Priority,Impact,Service offering,Business service,Assignment group,Assigned to,Comments and Work notes,Close notes
+INC10000,,Amit,,3 - Medium,3 - Low,,Identity Services,Identity Management,Agent_9,"User reports: access denied + system slow since morning.
+[ERROR] timeout 504",Configuration updated.
+INC10001,,,Neha,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,,"User reports: cannot login since morning.
+NullPointerException at module X",Issue resolved after restart.
+INC10002,Not receiving emails + system slow,Sarah K,Priya,3 - Medium,2 - Medium,Email,Communication,Messaging Team,Agent_2,User reports: not receiving emails + system slow since morning.,Password reset fixed issue.
+INC10003,VPN disconnects frequently,,Unknown,2 - High,2 - Medium,Network,VPN Services,Network Team,Agent_8,User reports: vpn disconnects frequently since morning.,Issue resolved after restart.
+INC10004,Emails not syncing,Unknown,,3 - Medium,2 - Medium,Email,Communication,Messaging Team,Agent_7,User reports: emails not syncing since morning.,Device replaced.
+INC10005,Screen flickering,Unknown,Unknown,2 - High,2 - Medium,,End User Hardware,Hardware Support,Agent_9,"User reports: screen flickering since morning.
+[ERROR] timeout 504",
+INC10006,Permission issue,Unknown,Unknown,3 - Medium,3 - Low,,Identity Services,Identity Management,Agent_5,"User reports: permission issue since morning.
+[WARN] retrying connection",Configuration updated.
+INC10007,,Sarah K,Sarah K,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_4,User reports: cannot login since morning.,Password reset fixed issue.
+INC10008,Outlook slow,Finance User,,2 - High,,,,Messaging Team,Agent_9,User reports: outlook slow since morning.,Configuration updated.
+INC10009,Unable to access VPN,,Finance User,2 - High,2 - Medium,Network,VPN Services,Network Team,,User reports: unable to access vpn since morning.,Device replaced.
+INC10010,Cannot login + system slow,Unknown,,3 - Medium,3 - Low,,User Access,Service Desk - English,Agent_1,User reports: cannot login + system slow since morning.,Reinstalled application.
+INC10011,VPN disconnects frequently,Priya,Priya,2 - High,2 - Medium,Network,VPN Services,Network Team,Agent_9,User reports: vpn disconnects frequently since morning.,Password reset fixed issue.
+INC10012,VPN not connecting,Unknown,Neha,2 - High,,Network,VPN Services,Network Team,Agent_4,"User reports: vpn not connecting since morning.
+Auth failed: invalid credentials",Device replaced.
+INC10013,Unable to submit form + system slow,Sarah K,Sarah K,3 - Medium,3 - Low,,Business Applications,Application Support,,User reports: unable to submit form + system slow since morning.,Configuration updated.
+INC10014,Cannot login,Unknown,Unknown,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_1,User reports: cannot login since morning.,Issue resolved after restart.
+INC10015,Cannot login,Sarah K,Sarah K,3 - Medium,3 - Low,Active Directory,User Access,,Agent_7,,Configuration updated.
+INC10016,Unable to access VPN,,Mike Ross,2 - High,,,VPN Services,Network Team,,User reports: unable to access vpn since morning.,Device replaced.
+INC10017,Password not working,Priya,Priya,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,,User reports: password not working since morning.,Configuration updated.
+INC10018,Screen flickering,,Priya,2 - High,2 - Medium,Laptop,End User Hardware,Hardware Support,,User reports: screen flickering since morning.,Issue resolved after restart.
+INC10019,Password not working,,Unknown,3 - Medium,3 - Low,Active Directory,,Service Desk - English,Agent_6,User reports: password not working since morning.,Configuration updated.
+INC10020,SAP error,Priya,Priya,3 - Medium,3 - Low,SAP,Business Applications,Application Support,Agent_6,User reports: sap error since morning.,
+INC10021,Not receiving emails,Rahul,Rahul,3 - Medium,2 - Medium,Email,Communication,,Agent_5,User reports: not receiving emails since morning.,Password reset fixed issue.
+INC10022,Outlook slow,Priya,Priya,2 - High,2 - Medium,Email,Communication,Messaging Team,,User reports: outlook slow since morning.,Reinstalled application.
+INC10023,Password not working,Priya,,3 - Medium,3 - Low,,User Access,Service Desk - English,Agent_9,User reports: password not working since morning.,Device replaced.
+INC10024,Password not working + system slow,Finance User,Finance User,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_3,User reports: password not working + system slow since morning.,Configuration updated.
+INC10025,Unable to access VPN,Unknown,Unknown,2 - High,,Network,VPN Services,Network Team,,"User reports: unable to access vpn since morning.
+Disk usage 99%",Issue resolved after restart.
+INC10026,Laptop not turning on,Rahul,Rahul,,2 - Medium,Laptop,End User Hardware,Hardware Support,Agent_7,User reports: laptop not turning on since morning.,Issue resolved after restart.
+INC10027,VPN disconnects frequently,Rahul,Rahul,2 - High,2 - Medium,Network,VPN Services,Network Team,Agent_2,,Device replaced.
+INC10028,Password not working,Priya,Priya,3 - Medium,3 - Low,Active Directory,,Service Desk - English,Agent_4,User reports: password not working since morning.,Device replaced.
+INC10029,Cannot login + system slow,John Doe,John Doe,3 - Medium,3 - Low,Active Directory,User Access,,Agent_3,,
+INC10030,Not receiving emails,Rahul,Rahul,2 - High,2 - Medium,Email,,Messaging Team,,"User reports: not receiving emails since morning.
+[WARN] retrying connection",
+INC10031,System very slow + system slow,Neha,Neha,2 - High,2 - Medium,Laptop,End User Hardware,Hardware Support,Agent_10,User reports: system very slow + system slow since morning.,Password reset fixed issue.
+INC10032,Password not working,Priya,Priya,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_5,User reports: password not working since morning.,Device replaced.
+INC10033,Unable to access VPN,,Unknown,2 - High,2 - Medium,Network,VPN Services,Network Team,Agent_6,User reports: unable to access vpn since morning.,Device replaced.
+INC10034,,Amit,Amit,3 - Medium,3 - Low,IAM,Identity Services,Identity Management,Agent_9,User reports: permission issue since morning.,Reinstalled application.
+INC10035,Emails not syncing,Amit,Unknown,2 - High,,,Communication,Messaging Team,Agent_6,,Configuration updated.
+INC10036,Laptop not turning on,Rahul,Rahul,,2 - Medium,Laptop,End User Hardware,Hardware Support,Agent_10,User reports: laptop not turning on since morning.,Issue resolved after restart.
+INC10037,System very slow,,Rahul,2 - High,2 - Medium,,End User Hardware,Hardware Support,,User reports: system very slow since morning.,Configuration updated.
+INC10038,Emails not syncing,Amit,Amit,3 - Medium,2 - Medium,Email,Communication,Messaging Team,,"User reports: emails not syncing since morning.
+[WARN] retrying connection",Reinstalled application.
+INC10039,Cannot access shared folder,Finance User,,,3 - Low,IAM,Identity Services,,Agent_10,,Reinstalled application.
+INC10040,Not receiving emails + system slow,Mike Ross,Mike Ross,3 - Medium,2 - Medium,Email,Communication,,Agent_3,User reports: not receiving emails + system slow since morning.,Password reset fixed issue.
+INC10041,Screen flickering + system slow,Sarah K,,2 - High,2 - Medium,,End User Hardware,Hardware Support,Agent_8,User reports: screen flickering + system slow since morning.,Device replaced.
+INC10042,SAP error,Finance User,Finance User,3 - Medium,3 - Low,SAP,,Application Support,Agent_2,,Issue resolved after restart.
+INC10043,Screen flickering,Amit,Amit,2 - High,2 - Medium,Laptop,End User Hardware,Hardware Support,Agent_7,User reports: screen flickering since morning.,Device replaced.
+INC10044,Password not working,Finance User,Finance User,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_4,User reports: password not working since morning.,Device replaced.
+INC10045,Screen flickering,,Rahul,2 - High,2 - Medium,Laptop,End User Hardware,Hardware Support,,,Password reset fixed issue.
+INC10046,VPN not connecting,Amit,Amit,2 - High,2 - Medium,Network,VPN Services,Network Team,Agent_1,User reports: vpn not connecting since morning.,Issue resolved after restart.
+INC10047,Emails not syncing,,Rahul,2 - High,2 - Medium,,Communication,Messaging Team,Agent_3,,Reinstalled application.
+INC10048,Unable to submit form,,Mike Ross,3 - Medium,3 - Low,SAP,Business Applications,Application Support,Agent_10,User reports: unable to submit form since morning.,Device replaced.
+INC10049,System very slow + system slow,Rahul,Rahul,,2 - Medium,Laptop,,Hardware Support,Agent_1,"User reports: system very slow + system slow since morning.
+Disk usage 99%",Configuration updated.
+INC10050,Emails not syncing,Neha,Neha,2 - High,2 - Medium,Email,Communication,,Agent_5,User reports: emails not syncing since morning.,Password reset fixed issue.
+INC10051,Application crash,Amit,,3 - Medium,,SAP,Business Applications,Application Support,Agent_7,"User reports: application crash since morning.
+Disk usage 99%",Reinstalled application.
+INC10052,Laptop not turning on,Sarah K,Sarah K,,2 - Medium,,End User Hardware,Hardware Support,Agent_10,,Reinstalled application.
+INC10053,,Sarah K,John Doe,3 - Medium,3 - Low,IAM,Identity Services,Identity Management,Agent_10,User reports: permission issue since morning.,Device replaced.
+INC10054,Password not working,,Neha,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_2,"User reports: password not working since morning.
+Disk usage 99%",
+INC10055,Unable to access VPN,John Doe,Neha,2 - High,2 - Medium,Network,VPN Services,Network Team,,"User reports: unable to access vpn since morning.
+[WARN] retrying connection",
+INC10056,Unable to access VPN,,John Doe,,2 - Medium,,,Network Team,Agent_6,,Password reset fixed issue.
+INC10057,,Unknown,Unknown,3 - Medium,3 - Low,SAP,,,,,Issue resolved after restart.
+INC10058,Unable to submit form,Rahul,Rahul,,3 - Low,SAP,Business Applications,Application Support,Agent_7,User reports: unable to submit form since morning.,Device replaced.
+INC10059,System very slow,Sarah K,Sarah K,,2 - Medium,,,Hardware Support,Agent_3,User reports: system very slow since morning.,Reinstalled application.
+INC10060,Not receiving emails + system slow,Neha,Neha,3 - Medium,2 - Medium,Email,Communication,,Agent_9,User reports: not receiving emails + system slow since morning.,Issue resolved after restart.
+INC10061,Screen flickering,Unknown,Amit,,2 - Medium,,End User Hardware,Hardware Support,Agent_2,"User reports: screen flickering since morning.
+NullPointerException at module X",Reinstalled application.
+INC10062,Emails not syncing,Neha,Neha,2 - High,2 - Medium,Email,Communication,Messaging Team,,User reports: emails not syncing since morning.,Password reset fixed issue.
+INC10063,,Amit,Rahul,,3 - Low,IAM,,Identity Management,,User reports: cannot access shared folder since morning.,Issue resolved after restart.
+INC10064,,Sarah K,Sarah K,3 - Medium,3 - Low,SAP,Business Applications,,Agent_1,User reports: unable to submit form since morning.,Device replaced.
+INC10065,Screen flickering,,Sarah K,2 - High,2 - Medium,Laptop,,Hardware Support,Agent_9,"User reports: screen flickering since morning.
+Disk usage 99%",Configuration updated.
+INC10066,Cannot access shared folder,Priya,Amit,3 - Medium,3 - Low,IAM,Identity Services,Identity Management,Agent_10,"User reports: cannot access shared folder since morning.
+Auth failed: invalid credentials",Password reset fixed issue.
+INC10067,Permission issue + system slow,Sarah K,,3 - Medium,,IAM,Identity Services,Identity Management,Agent_2,User reports: permission issue + system slow since morning.,Reinstalled application.
+INC10068,Unable to submit form,Finance User,Finance User,,,SAP,Business Applications,Application Support,Agent_9,,Password reset fixed issue.
+INC10069,Screen flickering,Mike Ross,Mike Ross,2 - High,2 - Medium,,,Hardware Support,Agent_5,User reports: screen flickering since morning.,Device replaced.
+INC10070,,Mike Ross,,3 - Medium,3 - Low,SAP,,Application Support,,User reports: sap error since morning.,Device replaced.
+INC10071,Password not working,,,3 - Medium,,Active Directory,User Access,Service Desk - English,Agent_1,User reports: password not working since morning.,Password reset fixed issue.
+INC10072,Application crash + system slow,,Mike Ross,3 - Medium,3 - Low,SAP,Business Applications,Application Support,Agent_4,User reports: application crash + system slow since morning.,Password reset fixed issue.
+INC10073,Laptop not turning on,Finance User,Finance User,2 - High,,Laptop,End User Hardware,Hardware Support,Agent_9,"User reports: laptop not turning on since morning.
+Disk usage 99%",Configuration updated.
+INC10074,Password not working + system slow,,Mike Ross,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_6,User reports: password not working + system slow since morning.,Password reset fixed issue.
+INC10075,Password not working,,Neha,3 - Medium,,,User Access,Service Desk - English,Agent_9,"User reports: password not working since morning.
+NullPointerException at module X",Device replaced.
+INC10076,Emails not syncing,John Doe,John Doe,3 - Medium,2 - Medium,,Communication,Messaging Team,Agent_3,,Configuration updated.
+INC10077,,Unknown,Unknown,3 - Medium,3 - Low,,User Access,Service Desk - English,Agent_2,User reports: login failed since morning since morning.,Device replaced.
+INC10078,Password not working,Mike Ross,,3 - Medium,3 - Low,Active Directory,,Service Desk - English,Agent_1,User reports: password not working since morning.,Device replaced.
+INC10079,Application crash,Priya,,3 - Medium,3 - Low,SAP,Business Applications,Application Support,Agent_3,User reports: application crash since morning.,Issue resolved after restart.
+INC10080,,Rahul,Mike Ross,3 - Medium,3 - Low,SAP,Business Applications,Application Support,Agent_6,User reports: application crash since morning.,Reinstalled application.
+INC10081,Cannot login,,Rahul,3 - Medium,,,User Access,Service Desk - English,Agent_7,,Password reset fixed issue.
+INC10082,System very slow,Sarah K,Sarah K,,2 - Medium,Laptop,End User Hardware,,Agent_5,User reports: system very slow since morning.,Device replaced.
+INC10083,Permission issue,Mike Ross,Mike Ross,3 - Medium,3 - Low,IAM,Identity Services,Identity Management,Agent_5,User reports: permission issue since morning.,Device replaced.
+INC10084,Access denied,Unknown,Unknown,3 - Medium,3 - Low,IAM,,Identity Management,Agent_2,User reports: access denied since morning.,Password reset fixed issue.
+INC10085,Application crash,Sarah K,,3 - Medium,3 - Low,SAP,Business Applications,,Agent_9,,
+INC10086,VPN disconnects frequently + system slow,Neha,Neha,2 - High,,Network,VPN Services,Network Team,Agent_3,"User reports: vpn disconnects frequently + system slow since morning.
+Auth failed: invalid credentials",Reinstalled application.
+INC10087,,Neha,Neha,3 - Medium,3 - Low,SAP,Business Applications,,Agent_9,User reports: unable to submit form since morning.,Issue resolved after restart.
+INC10088,Permission issue,Sarah K,,3 - Medium,3 - Low,IAM,Identity Services,Identity Management,Agent_6,,Device replaced.
+INC10089,Password not working,Mike Ross,Amit,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_9,User reports: password not working since morning.,Configuration updated.
+INC10090,Password not working,Priya,Priya,3 - Medium,3 - Low,,,,Agent_5,User reports: password not working since morning.,Issue resolved after restart.
+INC10091,Laptop not turning on,Priya,Priya,2 - High,2 - Medium,,,Hardware Support,Agent_6,"User reports: laptop not turning on since morning.
+Disk usage 99%",
+INC10092,Unable to submit form,,Mike Ross,,3 - Low,SAP,Business Applications,Application Support,Agent_5,User reports: unable to submit form since morning.,Device replaced.
+INC10093,Screen flickering,Finance User,Finance User,2 - High,2 - Medium,,End User Hardware,Hardware Support,Agent_10,User reports: screen flickering since morning.,Issue resolved after restart.
+INC10094,,Rahul,Priya,2 - High,2 - Medium,Network,VPN Services,Network Team,Agent_1,"User reports: unable to access vpn since morning.
+[ERROR] timeout 504",Password reset fixed issue.
+INC10095,Permission issue,Neha,Neha,3 - Medium,3 - Low,IAM,Identity Services,Identity Management,Agent_4,User reports: permission issue since morning.,Configuration updated.
+INC10096,Outlook slow,Finance User,Finance User,3 - Medium,2 - Medium,Email,Communication,,Agent_1,User reports: outlook slow since morning.,Reinstalled application.
+INC10097,Screen flickering,Finance User,,2 - High,2 - Medium,Laptop,End User Hardware,Hardware Support,,User reports: screen flickering since morning.,Reinstalled application.
+INC10098,Login failed since morning,John Doe,John Doe,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_2,User reports: login failed since morning since morning.,Password reset fixed issue.
+INC10099,Cannot login,Mike Ross,Mike Ross,3 - Medium,,Active Directory,User Access,Service Desk - English,Agent_6,"User reports: cannot login since morning.
+Disk usage 99%",Device replaced.
+INC10100,Laptop not turning on,Finance User,Finance User,2 - High,2 - Medium,Laptop,End User Hardware,Hardware Support,Agent_3,User reports: laptop not turning on since morning.,Reinstalled application.
+INC10101,Screen flickering,Rahul,Rahul,2 - High,2 - Medium,Laptop,End User Hardware,Hardware Support,Agent_1,"User reports: screen flickering since morning.
+[WARN] retrying connection",Device replaced.
+INC10102,Access denied,Mike Ross,Mike Ross,3 - Medium,3 - Low,IAM,Identity Services,Identity Management,Agent_10,User reports: access denied since morning.,Reinstalled application.
+INC10103,Unable to submit form,Priya,Priya,3 - Medium,,SAP,Business Applications,Application Support,,User reports: unable to submit form since morning.,Issue resolved after restart.
+INC10104,Login failed since morning,Finance User,Unknown,,3 - Low,Active Directory,User Access,Service Desk - English,Agent_1,User reports: login failed since morning since morning.,
+INC10105,,John Doe,John Doe,2 - High,2 - Medium,Email,Communication,Messaging Team,Agent_7,User reports: not receiving emails + system slow since morning.,Device replaced.
+INC10106,Login failed since morning,Unknown,Neha,,,Active Directory,User Access,Service Desk - English,Agent_9,"User reports: login failed since morning since morning.
+Auth failed: invalid credentials",Device replaced.
+INC10107,VPN disconnects frequently + system slow,,Rahul,2 - High,2 - Medium,Network,VPN Services,,Agent_8,User reports: vpn disconnects frequently + system slow since morning.,Issue resolved after restart.
+INC10108,Cannot login,Amit,Amit,3 - Medium,3 - Low,,User Access,Service Desk - English,Agent_5,User reports: cannot login since morning.,Configuration updated.
+INC10109,Access denied,Rahul,Rahul,,3 - Low,IAM,Identity Services,Identity Management,Agent_5,,Device replaced.
+INC10110,Login failed since morning,Rahul,Rahul,3 - Medium,,Active Directory,User Access,Service Desk - English,Agent_10,"User reports: login failed since morning since morning.
+[WARN] retrying connection",Reinstalled application.
+INC10111,Unable to submit form,Priya,Priya,3 - Medium,3 - Low,SAP,Business Applications,Application Support,Agent_10,User reports: unable to submit form since morning.,Reinstalled application.
+INC10112,Outlook slow,Unknown,Unknown,3 - Medium,2 - Medium,Email,Communication,,Agent_4,,Device replaced.
+INC10113,Unable to submit form,Amit,Neha,3 - Medium,3 - Low,SAP,Business Applications,Application Support,Agent_3,"User reports: unable to submit form since morning.
+Auth failed: invalid credentials",
+INC10114,,Unknown,Unknown,3 - Medium,3 - Low,SAP,Business Applications,Application Support,,User reports: application crash + system slow since morning.,Configuration updated.
+INC10115,Unable to submit form,,Finance User,3 - Medium,3 - Low,SAP,Business Applications,Application Support,,,
+INC10116,Unable to access VPN,Neha,Neha,2 - High,2 - Medium,Network,,Network Team,,User reports: unable to access vpn since morning.,Reinstalled application.
+INC10117,Login failed since morning + system slow,Mike Ross,,3 - Medium,,Active Directory,User Access,Service Desk - English,Agent_8,User reports: login failed since morning + system slow since morning.,Reinstalled application.
+INC10118,,John Doe,Neha,2 - High,2 - Medium,Email,Communication,Messaging Team,Agent_9,User reports: not receiving emails since morning.,
+INC10119,Cannot access shared folder + system slow,Neha,Rahul,3 - Medium,3 - Low,IAM,Identity Services,Identity Management,Agent_4,"User reports: cannot access shared folder + system slow since morning.
+[ERROR] timeout 504",Reinstalled application.
+INC10120,,Sarah K,Sarah K,3 - Medium,3 - Low,IAM,,,Agent_5,"User reports: cannot access shared folder since morning.
+[WARN] retrying connection",
+INC10121,,Unknown,Unknown,3 - Medium,3 - Low,,User Access,Service Desk - English,Agent_9,User reports: cannot login since morning.,Issue resolved after restart.
+INC10122,Unable to access VPN,Mike Ross,Mike Ross,2 - High,2 - Medium,Network,VPN Services,Network Team,Agent_10,,Issue resolved after restart.
+INC10123,System very slow,Rahul,Rahul,2 - High,2 - Medium,Laptop,End User Hardware,Hardware Support,Agent_3,User reports: system very slow since morning.,Reinstalled application.
+INC10124,,Priya,Priya,3 - Medium,3 - Low,IAM,Identity Services,Identity Management,Agent_4,"User reports: cannot access shared folder since morning.
+Disk usage 99%",Reinstalled application.
+INC10125,Screen flickering,,Amit,2 - High,2 - Medium,Laptop,End User Hardware,Hardware Support,,User reports: screen flickering since morning.,Device replaced.
+INC10126,Unable to submit form,Sarah K,Priya,3 - Medium,3 - Low,SAP,Business Applications,Application Support,,User reports: unable to submit form since morning.,Reinstalled application.
+INC10127,Unable to submit form,Priya,Priya,3 - Medium,3 - Low,SAP,,Application Support,Agent_3,User reports: unable to submit form since morning.,Configuration updated.
+INC10128,,,Sarah K,,3 - Low,,Business Applications,Application Support,Agent_4,User reports: application crash since morning.,Reinstalled application.
+INC10129,,Rahul,Rahul,2 - High,2 - Medium,Laptop,End User Hardware,Hardware Support,Agent_2,"User reports: system very slow since morning.
+Disk usage 99%",Device replaced.
+INC10130,Outlook slow + system slow,Sarah K,Sarah K,3 - Medium,2 - Medium,Email,Communication,Messaging Team,Agent_5,User reports: outlook slow + system slow since morning.,Reinstalled application.
+INC10131,Emails not syncing,Sarah K,Mike Ross,3 - Medium,2 - Medium,Email,Communication,Messaging Team,,User reports: emails not syncing since morning.,Password reset fixed issue.
+INC10132,Password not working,Finance User,Rahul,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_4,User reports: password not working since morning.,Configuration updated.
+INC10133,VPN disconnects frequently,Finance User,Finance User,2 - High,,Network,VPN Services,Network Team,Agent_2,"User reports: vpn disconnects frequently since morning.
+[ERROR] timeout 504",Reinstalled application.
+INC10134,Password not working,Sarah K,Sarah K,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_4,User reports: password not working since morning.,Password reset fixed issue.
+INC10135,,Amit,Amit,,3 - Low,SAP,Business Applications,,Agent_3,"User reports: unable to submit form + system slow since morning.
+Auth failed: invalid credentials",Issue resolved after restart.
+INC10136,Permission issue,Amit,,3 - Medium,3 - Low,IAM,Identity Services,Identity Management,Agent_6,User reports: permission issue since morning.,Issue resolved after restart.
+INC10137,Login failed since morning,Neha,Neha,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_8,User reports: login failed since morning since morning.,Device replaced.
+INC10138,Cannot login,Finance User,Mike Ross,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_2,User reports: cannot login since morning.,Issue resolved after restart.
+INC10139,Access denied + system slow,Amit,,3 - Medium,,IAM,Identity Services,,Agent_6,User reports: access denied + system slow since morning.,Device replaced.
+INC10140,,Rahul,Sarah K,,2 - Medium,,VPN Services,,Agent_3,"User reports: vpn disconnects frequently + system slow since morning.
+NullPointerException at module X",Reinstalled application.
+INC10141,VPN disconnects frequently,Finance User,Finance User,2 - High,2 - Medium,,VPN Services,,Agent_9,"User reports: vpn disconnects frequently since morning.
+[ERROR] timeout 504",Password reset fixed issue.
+INC10142,Access denied,Amit,,3 - Medium,3 - Low,IAM,,Identity Management,,User reports: access denied since morning.,
+INC10143,,,Rahul,,,Email,Communication,Messaging Team,Agent_9,User reports: outlook slow + system slow since morning.,Issue resolved after restart.
+INC10144,Cannot access shared folder,Mike Ross,Mike Ross,3 - Medium,3 - Low,IAM,Identity Services,Identity Management,Agent_5,User reports: cannot access shared folder since morning.,Configuration updated.
+INC10145,,Rahul,John Doe,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_3,User reports: cannot login + system slow since morning.,Password reset fixed issue.
+INC10146,,John Doe,John Doe,,3 - Low,IAM,Identity Services,Identity Management,Agent_6,User reports: access denied since morning.,Configuration updated.
+INC10147,Cannot access shared folder + system slow,Unknown,John Doe,3 - Medium,3 - Low,IAM,Identity Services,Identity Management,Agent_6,"User reports: cannot access shared folder + system slow since morning.
+Disk usage 99%",Reinstalled application.
+INC10148,Login failed since morning,Unknown,,3 - Medium,3 - Low,Active Directory,User Access,Service Desk - English,Agent_1,"User reports: login failed since morning since morning.
+[WARN] retrying connection",Configuration updated.
+INC10149,Cannot access shared folder,Neha,Neha,3 - Medium,3 - Low,,Identity Services,Identity Management,Agent_1,,Password reset fixed issue.
