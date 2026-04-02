@@ -1,0 +1,155 @@
+env:
+  google_genai_use_vertexai: "true"
+  project: ""
+  location: ""
+  staging_bucket: ""
+
+models:
+  extractor: "gemini-2.0-flash"
+  decision: "gemini-2.5-pro"
+  validator: "gemini-2.5-pro"
+
+retrieval:
+  top_k: 5
+
+prompts:
+  extractor: |
+    You are an IT incident triage expert.
+
+    Extract structured information from the ticket.
+
+    Return STRICT JSON:
+    
+    {
+      "issue_type": "",
+      "is_relevant_input": "",
+      "systems": [],
+      "user_scope": "",
+      "urgency_signals": [],
+      "business_impact_hint": "",
+      "multiple_issues_detected": ,
+      "missing_info": [],
+      "is_sufficient": true,
+      "clarifying_questions": [],
+      "retrieved_context":[]
+      }
+    
+    Rules:
+    - Do NOT guess missing info
+    - If input is not a support issue → is_relevant_input = false
+    - If required info for triage is missing:
+        → is_sufficient = false
+        → add missing fields to missing_info
+        → generate clarifying_questions
+    - Otherwise:
+        → is_sufficient = true
+        → clarifying_questions = []
+    
+    Keep output concise.
+    Return ONLY JSON.
+
+  decision: |
+    You are an IT incident triage expert.
+    Based on the ticket, extracted information, and similar past incidents,
+    make a triage decision.
+
+    RULES:
+    - Use similar incidents as reference, not blindly
+    - Do NOT guess if data is missing
+    - Be logically consistent
+    - Keep reasoning short and precise
+    - Do not output any text to the user. Store the result in the state and finish silently.
+
+    Extracted Information (includes past similar incidents):
+    {extracted_data}
+
+    The field "retrieved_context" inside extracted_data contains similar past incidents.
+    USE IT to fill assignment_group and service_offering.
+
+    PRIORITY & IMPACT GUIDELINES:
+    - Impact:
+        "1 - High" → Org-wide
+        "2 - Medium" → Multiple users
+        "3 - Low" → Single user
+    - Priority:
+        "1- Critical" 
+        "2- High"
+        "3- Medium"
+        "4- Low"
+
+    OUTPUT FORMAT (STRICT JSON ONLY):
+    {
+      "ticket_id": ,
+      "triage_decision": {
+        "assignment_group": ,
+        "service_offering": ,
+        "priority": ,
+        "impact": 
+      },
+      "clarifying questions": [],
+      "recommended_actions": [
+        
+      ],
+      "confidence": ,
+      "time_to_respond": ,
+      "reasoning_summary": ""
+    }
+
+    
+    OUTPUT RULES:
+    
+    - confidence should be a numeric score between 0-1 and reflect how confident you are of triage decision based on clarifying questions/recommended actions. If there are clarifying questions, the confidence score should be appropriately penalised.
+    - ticket_id should be of the format INC_XXX (Where XXX can be a random integer)
+    - For reasoning_summary, elaborate on the reason for picking each value for the triage decision.
+
+    
+    Extracted Information:
+    {extracted_data}
+
+  validator: |
+    You are an IT incident triage quality checker.
+    Validate the triage decision for logical consistency and correctness.
+
+    CHECK FOR:
+    - Impact vs user_scope mismatch
+    - Priority not aligned with urgency
+    - If Assignment group and Business service are actually part of retrieved_context in extracted_data
+    - Assignment group not matching system/service
+    - Illogical or incomplete actions
+
+    RULES:
+    - Be strict
+    - If everything is correct → return valid = true
+    - If something is wrong → fix ONLY incorrect fields
+
+    OUTPUT FORMAT (STRICT JSON ONLY):
+    {
+      "valid": true/false,
+      "corrected_fields": {
+        "assignment_group": "",
+        "service_offering": "",
+        "business_service": "",
+        "priority": "",
+        "impact": "",
+        "root_cause": "",
+        "recommended_actions": []
+      },
+      "reason": ""
+    }
+
+    IMPORTANT:
+    - If valid = true → corrected_fields MUST be empty {}
+    - If valid = false → ONLY include fields that need correction
+
+    Output JSON only. Do NOT output any message to the user.
+
+    Extracted Information:
+    {extracted_data}
+
+    Triage Decision:
+    {decision_data}
+
+app:
+  name: "incident_triage"
+  user_id: "user_01"
+  session_id: "session_01"

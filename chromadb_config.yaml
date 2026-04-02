@@ -1,0 +1,19 @@
+env:
+  google_genai_use_vertexai: "true"
+  project: ""
+  location: ""
+
+genai:
+  vertexai: true
+
+embedding:
+  model_id: "gemini-embedding-001"
+  task_type: "RETRIEVAL_QUERY"
+  output_dimensionality: 768
+
+chromadb:
+  persist_path: "./chroma_db_snit_mp"
+  collection_name: "servicenow_snit_mp"
+
+retrieval:
+  top_k: 5
